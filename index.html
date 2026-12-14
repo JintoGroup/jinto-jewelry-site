@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<script>
+/* 分享站资源/链接授权：站内请求自动补 sharecode；本地预览无需任何码 */
+(function () {
+  var q = new URLSearchParams(location.search);
+  var s = q.get("sharecode") || "";
+  try {
+    if (s) sessionStorage.setItem("xp-share", s);
+    else s = sessionStorage.getItem("xp-share") || "";
+  } catch (e) {}
+  window.XP_SHARE = s;
+  window.withShare = function (href) {
+    if (!s || !href) return href;
+    if (/^(https?:|mailto:|tel:|#|javascript:|data:|\/\/)/i.test(href)) return href;
+    try {
+      var u = new URL(href, location.href);
+      if (u.origin !== location.origin) return href;
+      if (!u.searchParams.has("sharecode")) u.searchParams.set("sharecode", s);
+      var base = location.pathname.replace(/[^/]*$/, "");
+      var rel = u.pathname.indexOf(base) === 0 ? u.pathname.slice(base.length) : u.pathname.replace(/^\/+/, "");
+      return rel + u.search + u.hash;
+    } catch (e) { return href; }
+  };
+  function fixA(a) { var h = a.getAttribute("href"); if (!h) return; var f = window.withShare(h); if (f !== h) a.setAttribute("href", f); }
+  function fixImg(i) { var h = i.getAttribute("src"); if (!h) return; var f = window.withShare(h); if (f !== h) i.setAttribute("src", f); }
+  function fixNodes(root) {
+    if (!root || root.nodeType !== 1) return;
+    if (root.matches) { if (root.matches("a[href]")) fixA(root); if (root.matches("img[src]")) fixImg(root); }
+    if (root.querySelectorAll) { root.querySelectorAll("a[href]").forEach(fixA); root.querySelectorAll("img[src]").forEach(fixImg); }
+  }
+  document.addEventListener("DOMContentLoaded", function () { fixNodes(document.body); });
+  if (window.MutationObserver) {
+    new MutationObserver(function (rs) { rs.forEach(function (r) { (r.addedNodes || []).forEach(fixNodes); }); })
+      .observe(document.documentElement, { childList: true, subtree: true });
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest && e.target.closest("a[href]"); if (a) fixA(a);
+  }, true);
+})();
+</script>
+<script>
+/* 静态样式表同步带码：<link> 在解析期即发请求，MutationObserver 来不及，故用 document.write 在解析期输出 */
+(function () {
+  var q = window.XP_SHARE ? "?sharecode=" + encodeURIComponent(window.XP_SHARE) : "";
+  document.write('<link rel="stylesheet" href="css/style.css' + q + '">');
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap">
+<title>Jinto Jewelry 时尚首饰批发 — 莫桑比克首饰供货</title>
+<meta name="description" content="Jinto Jewelry 时尚首饰批发：3898 款现货，耳饰、吊坠、项链、手链、戒指、套装全品类，仅显示莫币零售价，整单 200 件起订，200/500/1000 件享 10%/15%/20% 阶梯优惠，支持混批选购。">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+
+
+
+
+
+<link rel="canonical" href="https://jinto-jewelry.com/">
+<link rel="alternate" hreflang="zh-CN" href="https://jinto-jewelry.com/?lang=zh">
+<link rel="alternate" hreflang="en" href="https://jinto-jewelry.com/?lang=en">
+<link rel="alternate" hreflang="pt-PT" href="https://jinto-jewelry.com/?lang=pt">
+<link rel="alternate" hreflang="x-default" href="https://jinto-jewelry.com/">
+<meta name="keywords" content="首饰批发,莫桑比克首饰,时尚首饰批发,耳饰批发,项链批发,手链批发,戒指批发,莫币价格,马普托,Jinto Jewelry,Maputo,wholesale jewelry Mozambique jewelry wholesale, Mozambique jewelry, fashion jewelry wholesale, earrings wholesale, necklace wholesale, bracelet wholesale, ring wholesale, Jinto Jewelry, Maputo atacado de bijuteria, joalharia Moçambique, brincos, colares, pulseiras, anéis, Jinto Jewelry, Maputo">
+<meta name="robots" content="index,follow">
+<meta name="geo.region" content="MZ">
+<meta name="geo.placename" content="Maputo, Mozambique">
+<meta name="geo.position" content="-25.969;32.573">
+<meta name="ICBM" content="-25.969, 32.573">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jinto Jewelry">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:title" content="Jinto Jewelry — Fashion Jewelry Wholesale in Mozambique">
+<meta property="og:description" content="Jinto Jewelry fashion jewelry wholesale: 3,898 in-stock styles across earrings, pendants, necklaces, bracelets, rings and sets. Mozambican metical retail prices only, MOQ 200 pcs, tiered discounts 10%/15%/20% at 200/500/1000 pcs, mixed orders in stock.">
+<meta property="og:url" content="https://jinto-jewelry.com/">
+<meta property="og:image" content="https://jinto-jewelry.com/images/logo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jinto Jewelry — Fashion Jewelry Wholesale in Mozambique">
+<meta name="twitter:description" content="Jinto Jewelry fashion jewelry wholesale: 3,898 in-stock styles across earrings, pendants, necklaces, bracelets, rings and sets. Mozambican metical retail prices only, MOQ 200 pcs, tiered discounts 10%/15%/20% at 200/500/1000 pcs, mixed orders in stock.">
+<meta name="twitter:image" content="https://jinto-jewelry.com/images/logo.jpg">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://jinto-jewelry.com/#organization", "name": "Jinto Jewelry", "alternateName": "Jinto 首饰", "legalName": "Jinto Jewelry", "url": "https://jinto-jewelry.com/", "logo": "https://jinto-jewelry.com/images/logo.jpg", "areaServed": ["Mozambique", "Zambia", "East Africa", "Southern Africa"], "address": {"@type": "PostalAddress", "addressCountry": "MO", "addressLocality": "Maputo"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "telephone": "+86-139-3043-3358", "email": "paul_gaoyiqi@163.com", "availableLanguage": ["Chinese", "English", "Portuguese"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://jinto-jewelry.com/#website", "url": "https://jinto-jewelry.com/", "name": "Jinto Jewelry", "inLanguage": ["zh-CN", "en", "pt-PT"], "publisher": {"@id": "https://jinto-jewelry.com/#organization"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://jinto-jewelry.com/#webpage", "url": "https://jinto-jewelry.com/", "name": "Jinto Jewelry — Fashion Jewelry Wholesale in Mozambique", "description": "Jinto Jewelry fashion jewelry wholesale: 3,898 in-stock styles across earrings, pendants, necklaces, bracelets, rings and sets. Mozambican metical retail prices only, MOQ 200 pcs, tiered discounts 10%/15%/20% at 200/500/1000 pcs, mixed orders in stock.", "inLanguage": ["zh-CN", "en", "pt-PT"], "isPartOf": {"@id": "https://jinto-jewelry.com/#website"}, "about": {"@id": "https://jinto-jewelry.com/#organization"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Product categories", "numberOfItems": 14, "itemListElement": []}</script>
+
+</head>
+<body>
+<div class="notice-bar" data-i18n="notice_text">全站仅展示莫币零售价（进一取整）· 整单 200 件起订（单款数量不限）· 200/500/1000 件享 10%/15%/20% 优惠</div>
+<div id="app-header"></div>
+<main>
+<section class="hero"><div class="container hero-inner">
+  <div class="hero-copy">
+    <div class="hero-eyebrow" data-i18n="hero_eyebrow">3898 款现货 · 支持混批选购</div>
+    <h1><span data-i18n="hero_title">时尚首饰，莫桑比克批发供货</span><em data-i18n="hero_sub">Jinto 首饰 · 马普托</em></h1>
+    <p class="hero-desc" data-i18n="hero_desc">耳饰、吊坠、项链、手链、戒指、套装全品类供应。全站只标莫币零售价，按整单数量自动享阶梯优惠，选好产品与数量即可导出清单发给销售。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary btn-lg" href="products.html" data-i18n="hero_cta">开始选品</a>
+      <a class="btn btn-outline btn-lg" href="wholesale.html" data-i18n="hero_cta2">查看批发优惠</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-showcase" id="hero-showcase" aria-hidden="false"></div>
+    <div class="hero-stats">
+      <div class="hero-stat"><span data-i18n="hs1">在售款式</span><span>3 898</span></div>
+      <div class="hero-stat"><span data-i18n="hs2">一级品类</span><span>14</span></div>
+      <div class="hero-stat"><span data-i18n="hs3">起订量</span><span data-i18n="moq_display">200 件</span></div>
+      <div class="hero-stat"><span data-i18n="hs4">最高优惠</span><span>−20%</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="container">
+  <div class="section-head"><div><h2 data-i18n="cat_title">按品类选购</h2><p data-i18n="cat_desc">14 个一级品类，支持跨品类混批。</p></div></div>
+  <div class="category-grid" id="category-grid"></div>
+</div></section>
+
+<section class="section-alt"><div class="container">
+  <div class="section-head"><div><h2 data-i18n="feat_title">推荐 / 热卖款</h2><p data-i18n="feat_desc">来自中文站精选款式，已按新价格表重新上架。</p></div>
+    <a class="btn btn-outline btn-sm" href="products.html" data-i18n="nav_products">产品</a></div>
+  <div class="product-grid" id="featured-grid"></div>
+</div></section>
+
+<section><div class="container">
+  <div class="section-head"><div><h2 data-i18n="why_title">为什么选择我们</h2><p data-i18n="why_desc">面向批发买家与零售门店的供货方案</p></div></div>
+  <div class="strength-grid">
+    <div class="strength-card"><div class="strength-num">01</div><h3 data-i18n="why1_t">莫币零售价</h3><p data-i18n="why1_d">全站只标注莫币零售价，进一法取整、不显示小数，方便核算成本。</p></div>
+    <div class="strength-card"><div class="strength-num">02</div><h3 data-i18n="why2_t">阶梯优惠</h3><p data-i18n="why2_d">整单 200 件 9 折、500 件 85 折、1000 件 8 折。</p></div>
+    <div class="strength-card"><div class="strength-num">03</div><h3 data-i18n="why3_t">支持混批</h3><p data-i18n="why3_d">不同款式、品类可合并计算整单数量，灵活凑单达到阶梯。</p></div>
+    <div class="strength-card"><div class="strength-num">04</div><h3 data-i18n="why4_t">现货直供</h3><p data-i18n="why4_d">海量现货，多款式多材质，可灵活搭配下单。</p></div>
+    <div class="strength-card"><div class="strength-num">05</div><h3 data-i18n="why5_t">中国集货</h3><p data-i18n="why5_d">统一验货，可空运或海运，运费实报实销。</p></div>
+    <div class="strength-card"><div class="strength-num">06</div><h3 data-i18n="why6_t">人工跟进</h3><p data-i18n="why6_d">清单由销售人工确认报价，不在线成交。</p></div>
+  </div>
+</div></section>
+
+<section class="cta-band"><div class="container cta-inner">
+  <div><h2 data-i18n="cta_title">准备好了？把选好的清单发给我们</h2><p data-i18n="cta_desc">选品 → 填数量（整单满 200 件）→ 导出 Excel/CSV → WhatsApp 或微信发送。</p></div>
+  <div class="cta-actions"><a class="btn btn-primary btn-lg" href="rfq.html" data-i18n="cta_btn">打开选品清单</a>
+  <a class="btn btn-outline btn-lg" href="contact.html" data-i18n="cta_btn2">联系销售</a></div>
+</div></section>
+</main>
+<div id="app-footer"></div>
+<div id="app-chat"></div>
+<script>
+/* 三个脚本同步带码；本地预览无码时走原路径，行为完全一致 */
+(function () {
+  var q = window.XP_SHARE ? "?sharecode=" + encodeURIComponent(window.XP_SHARE) : "";
+  document.write(
+    '<script src="js/icons.js' + q + '"><\/script>' +
+    '<script src="data/products.js' + q + '"><\/script>' +
+    '<script src="js/main.js' + q + '"><\/script>'
+  );
+})();
+</script>
+</body>
+</html>

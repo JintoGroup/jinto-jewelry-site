@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<script>
+/* 分享站资源/链接授权：站内请求自动补 sharecode；本地预览无需任何码 */
+(function () {
+  var q = new URLSearchParams(location.search);
+  var s = q.get("sharecode") || "";
+  try {
+    if (s) sessionStorage.setItem("xp-share", s);
+    else s = sessionStorage.getItem("xp-share") || "";
+  } catch (e) {}
+  window.XP_SHARE = s;
+  window.withShare = function (href) {
+    if (!s || !href) return href;
+    if (/^(https?:|mailto:|tel:|#|javascript:|data:|\/\/)/i.test(href)) return href;
+    try {
+      var u = new URL(href, location.href);
+      if (u.origin !== location.origin) return href;
+      if (!u.searchParams.has("sharecode")) u.searchParams.set("sharecode", s);
+      var base = location.pathname.replace(/[^/]*$/, "");
+      var rel = u.pathname.indexOf(base) === 0 ? u.pathname.slice(base.length) : u.pathname.replace(/^\/+/, "");
+      return rel + u.search + u.hash;
+    } catch (e) { return href; }
+  };
+  function fixA(a) { var h = a.getAttribute("href"); if (!h) return; var f = window.withShare(h); if (f !== h) a.setAttribute("href", f); }
+  function fixImg(i) { var h = i.getAttribute("src"); if (!h) return; var f = window.withShare(h); if (f !== h) i.setAttribute("src", f); }
+  function fixNodes(root) {
+    if (!root || root.nodeType !== 1) return;
+    if (root.matches) { if (root.matches("a[href]")) fixA(root); if (root.matches("img[src]")) fixImg(root); }
+    if (root.querySelectorAll) { root.querySelectorAll("a[href]").forEach(fixA); root.querySelectorAll("img[src]").forEach(fixImg); }
+  }
+  document.addEventListener("DOMContentLoaded", function () { fixNodes(document.body); });
+  if (window.MutationObserver) {
+    new MutationObserver(function (rs) { rs.forEach(function (r) { (r.addedNodes || []).forEach(fixNodes); }); })
+      .observe(document.documentElement, { childList: true, subtree: true });
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest && e.target.closest("a[href]"); if (a) fixA(a);
+  }, true);
+})();
+</script>
+<script>
+/* 静态样式表同步带码：<link> 在解析期即发请求，MutationObserver 来不及，故用 document.write 在解析期输出 */
+(function () {
+  var q = window.XP_SHARE ? "?sharecode=" + encodeURIComponent(window.XP_SHARE) : "";
+  document.write('<link rel="stylesheet" href="css/style.css' + q + '">');
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>批发政策 — 阶梯优惠与起订量 | Jinto Jewelry</title>
+<meta name="description" content="Jinto Jewelry 批发政策：整单 200 件起订，200/500/1000 件享 10%/15%/20% 阶梯优惠，支持混批现货直供。">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+
+
+
+
+<link rel="canonical" href="https://jinto-jewelry.com/wholesale.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jinto-jewelry.com/wholesale.html?lang=zh">
+<link rel="alternate" hreflang="en" href="https://jinto-jewelry.com/wholesale.html?lang=en">
+<link rel="alternate" hreflang="pt-PT" href="https://jinto-jewelry.com/wholesale.html?lang=pt">
+<link rel="alternate" hreflang="x-default" href="https://jinto-jewelry.com/wholesale.html">
+<meta name="keywords" content="批发政策,阶梯优惠,起订量,混批,现货直供 wholesale policy, tiered discounts, MOQ, mixed orders política grossista, descontos, MOQ, misturas">
+<meta name="robots" content="index,follow">
+<meta name="geo.region" content="MZ">
+<meta name="geo.placename" content="Maputo, Mozambique">
+<meta name="geo.position" content="-25.969;32.573">
+<meta name="ICBM" content="-25.969, 32.573">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jinto Jewelry">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:title" content="Wholesale Policy — Tiered Discounts & MOQ | Jinto Jewelry">
+<meta property="og:description" content="Jinto Jewelry wholesale policy: MOQ 200 pcs, tiered discounts 10%/15%/20% at 200/500/1000 pcs, mixed orders in stock.">
+<meta property="og:url" content="https://jinto-jewelry.com/wholesale.html">
+<meta property="og:image" content="https://jinto-jewelry.com/images/logo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wholesale Policy — Tiered Discounts & MOQ | Jinto Jewelry">
+<meta name="twitter:description" content="Jinto Jewelry wholesale policy: MOQ 200 pcs, tiered discounts 10%/15%/20% at 200/500/1000 pcs, mixed orders in stock.">
+<meta name="twitter:image" content="https://jinto-jewelry.com/images/logo.jpg">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://jinto-jewelry.com/#organization", "name": "Jinto Jewelry", "alternateName": "Jinto 首饰", "legalName": "Jinto Jewelry", "url": "https://jinto-jewelry.com/", "logo": "https://jinto-jewelry.com/images/logo.jpg", "areaServed": ["Mozambique", "Zambia", "East Africa", "Southern Africa"], "address": {"@type": "PostalAddress", "addressCountry": "MO", "addressLocality": "Maputo"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "telephone": "+86-139-3043-3358", "email": "paul_gaoyiqi@163.com", "availableLanguage": ["Chinese", "English", "Portuguese"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://jinto-jewelry.com/#website", "url": "https://jinto-jewelry.com/", "name": "Jinto Jewelry", "inLanguage": ["zh-CN", "en", "pt-PT"], "publisher": {"@id": "https://jinto-jewelry.com/#organization"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://jinto-jewelry.com/wholesale.html#webpage", "url": "https://jinto-jewelry.com/wholesale.html", "name": "Wholesale Policy — Tiered Discounts & MOQ | Jinto Jewelry", "description": "Jinto Jewelry wholesale policy: MOQ 200 pcs, tiered discounts 10%/15%/20% at 200/500/1000 pcs, mixed orders in stock.", "inLanguage": ["zh-CN", "en", "pt-PT"], "isPartOf": {"@id": "https://jinto-jewelry.com/#website"}, "about": {"@id": "https://jinto-jewelry.com/#organization"}}</script>
+
+</head>
+<body>
+<div class="notice-bar" data-i18n="notice_text">全站仅展示莫币零售价（进一取整）· 整单 200 件起订（单款数量不限）· 200/500/1000 件享 10%/15%/20% 优惠</div>
+<div id="app-header"></div>
+<main>
+<section class="page-hero"><div class="container">
+  <h1 data-i18n="wh_title">批发政策与阶梯优惠</h1><p data-i18n="wh_desc">透明的价格与订货规则，方便你核算成本</p>
+</div></section>
+<section><div class="container narrow">
+  <div class="wholesale-lead"><div class="wholesale-lead-icon">%</div>
+    <div><h2 data-i18n="wh_tier_t">数量阶梯</h2><p data-i18n="wh_tier_d">按整单合计件数：200 件 -10%、500 件 -15%、1000 件 -20%。</p></div></div>
+  <table class="tier-table big" id="tier-table"></table>
+  <div class="retail-only-note" data-i18n="retail_only">本站仅展示莫币零售价；批发价表仅供招商加盟内部使用，不对外发布。</div>
+  <p class="tier-tip" data-i18n="tier_tip">档位按建议零售价区间划分，与颜色、材质、品类无关。</p>
+  <div class="strength-grid two-col">
+    <div class="strength-card"><h3 data-i18n="wh_moq_t">起订量</h3><p data-i18n="wh_moq_d">整单合计 200 件起订，200 件以下订单不接；支持跨品类混批凑量。</p></div>
+    <div class="strength-card"><h3 data-i18n="wh_mix_t">混批规则</h3><p data-i18n="wh_mix_d">支持跨品类、跨材质混批，整单数量合并计算，统一享受对应阶梯优惠。</p></div>
+    <div class="strength-card"><h3 data-i18n="wh_custom_t">定制服务</h3><p data-i18n="wh_custom_d">多款式、多材质现货，可按清单灵活搭配下单，交期与费用另行确认。</p></div>
+    <div class="strength-card"><h3 data-i18n="wh_ship_t">交付方式</h3><p data-i18n="wh_ship_d">中国集货统一验货，可空运或海运至莫桑比克及周边国家，运费实报实销。</p></div>
+    <div class="strength-card"><h3 data-i18n="wh_pay_t">报价与付款</h3><p data-i18n="wh_pay_d">网站仅展示莫币零售价；批发价另附内部报价表用于招商加盟，正式报价由销售确认。</p></div>
+    <div class="strength-card"><h3 data-i18n="why6_t">人工跟进</h3><p data-i18n="why6_d">清单由销售人工确认报价，不在线成交，避免误差。</p></div>
+  </div>
+  <div class="cta-inline"><a class="btn btn-primary btn-lg" href="products.html" data-i18n="hero_cta">开始选品</a>
+    <a class="btn btn-outline btn-lg" href="contact.html" data-i18n="cta_btn2">联系销售</a></div>
+</div></section>
+</main>
+<div id="app-footer"></div>
+<div id="app-chat"></div>
+<script>
+/* 三个脚本同步带码；本地预览无码时走原路径，行为完全一致 */
+(function () {
+  var q = window.XP_SHARE ? "?sharecode=" + encodeURIComponent(window.XP_SHARE) : "";
+  document.write(
+    '<script src="js/icons.js' + q + '"><\/script>' +
+    '<script src="data/products.js' + q + '"><\/script>' +
+    '<script src="js/main.js' + q + '"><\/script>'
+  );
+})();
+</script>
+</body>
+</html>

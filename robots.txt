@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://jinto-jewelry.com/sitemap.xml
+
+# Disallow sharecode query-param duplicates; lang handled via hreflang
+Disallow: /*?sharecode=*

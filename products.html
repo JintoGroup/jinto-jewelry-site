@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<script>
+/* 分享站资源/链接授权：站内请求自动补 sharecode；本地预览无需任何码 */
+(function () {
+  var q = new URLSearchParams(location.search);
+  var s = q.get("sharecode") || "";
+  try {
+    if (s) sessionStorage.setItem("xp-share", s);
+    else s = sessionStorage.getItem("xp-share") || "";
+  } catch (e) {}
+  window.XP_SHARE = s;
+  window.withShare = function (href) {
+    if (!s || !href) return href;
+    if (/^(https?:|mailto:|tel:|#|javascript:|data:|\/\/)/i.test(href)) return href;
+    try {
+      var u = new URL(href, location.href);
+      if (u.origin !== location.origin) return href;
+      if (!u.searchParams.has("sharecode")) u.searchParams.set("sharecode", s);
+      var base = location.pathname.replace(/[^/]*$/, "");
+      var rel = u.pathname.indexOf(base) === 0 ? u.pathname.slice(base.length) : u.pathname.replace(/^\/+/, "");
+      return rel + u.search + u.hash;
+    } catch (e) { return href; }
+  };
+  function fixA(a) { var h = a.getAttribute("href"); if (!h) return; var f = window.withShare(h); if (f !== h) a.setAttribute("href", f); }
+  function fixImg(i) { var h = i.getAttribute("src"); if (!h) return; var f = window.withShare(h); if (f !== h) i.setAttribute("src", f); }
+  function fixNodes(root) {
+    if (!root || root.nodeType !== 1) return;
+    if (root.matches) { if (root.matches("a[href]")) fixA(root); if (root.matches("img[src]")) fixImg(root); }
+    if (root.querySelectorAll) { root.querySelectorAll("a[href]").forEach(fixA); root.querySelectorAll("img[src]").forEach(fixImg); }
+  }
+  document.addEventListener("DOMContentLoaded", function () { fixNodes(document.body); });
+  if (window.MutationObserver) {
+    new MutationObserver(function (rs) { rs.forEach(function (r) { (r.addedNodes || []).forEach(fixNodes); }); })
+      .observe(document.documentElement, { childList: true, subtree: true });
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest && e.target.closest("a[href]"); if (a) fixA(a);
+  }, true);
+})();
+</script>
+<script>
+/* 静态样式表同步带码：<link> 在解析期即发请求，MutationObserver 来不及，故用 document.write 在解析期输出 */
+(function () {
+  var q = window.XP_SHARE ? "?sharecode=" + encodeURIComponent(window.XP_SHARE) : "";
+  document.write('<link rel="stylesheet" href="css/style.css' + q + '">');
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全部首饰 — 3898 款现货批发 | Jinto Jewelry</title>
+<meta name="description" content="浏览 Jinto Jewelry 全部 3898 款首饰现货，按 14 大品类与价格档位筛选，整单 200 件起订，支持混批。">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+
+
+
+
+<link rel="canonical" href="https://jinto-jewelry.com/products.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jinto-jewelry.com/products.html?lang=zh">
+<link rel="alternate" hreflang="en" href="https://jinto-jewelry.com/products.html?lang=en">
+<link rel="alternate" hreflang="pt-PT" href="https://jinto-jewelry.com/products.html?lang=pt">
+<link rel="alternate" hreflang="x-default" href="https://jinto-jewelry.com/products.html">
+<meta name="keywords" content="首饰批发,耳饰,吊坠,项链,手链,戒指,套装,莫桑比克 jewelry wholesale, earrings, pendants, necklaces, bracelets, rings, sets, Mozambique bijuteria, brincos, pingentes, colares, pulseiras, anéis, conjuntos">
+<meta name="robots" content="index,follow">
+<meta name="geo.region" content="MZ">
+<meta name="geo.placename" content="Maputo, Mozambique">
+<meta name="geo.position" content="-25.969;32.573">
+<meta name="ICBM" content="-25.969, 32.573">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jinto Jewelry">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:title" content="All Jewelry — 3,898 In-Stock Styles | Jinto Jewelry">
+<meta property="og:description" content="Browse all 3,898 in-stock jewelry styles, filter by 14 categories and price tiers, MOQ 200 pcs, mixed orders supported.">
+<meta property="og:url" content="https://jinto-jewelry.com/products.html">
+<meta property="og:image" content="https://jinto-jewelry.com/images/logo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="All Jewelry — 3,898 In-Stock Styles | Jinto Jewelry">
+<meta name="twitter:description" content="Browse all 3,898 in-stock jewelry styles, filter by 14 categories and price tiers, MOQ 200 pcs, mixed orders supported.">
+<meta name="twitter:image" content="https://jinto-jewelry.com/images/logo.jpg">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://jinto-jewelry.com/#organization", "name": "Jinto Jewelry", "alternateName": "Jinto 首饰", "legalName": "Jinto Jewelry", "url": "https://jinto-jewelry.com/", "logo": "https://jinto-jewelry.com/images/logo.jpg", "areaServed": ["Mozambique", "Zambia", "East Africa", "Southern Africa"], "address": {"@type": "PostalAddress", "addressCountry": "MO", "addressLocality": "Maputo"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "telephone": "+86-139-3043-3358", "email": "paul_gaoyiqi@163.com", "availableLanguage": ["Chinese", "English", "Portuguese"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://jinto-jewelry.com/#website", "url": "https://jinto-jewelry.com/", "name": "Jinto Jewelry", "inLanguage": ["zh-CN", "en", "pt-PT"], "publisher": {"@id": "https://jinto-jewelry.com/#organization"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://jinto-jewelry.com/products.html#webpage", "url": "https://jinto-jewelry.com/products.html", "name": "All Jewelry — 3,898 In-Stock Styles | Jinto Jewelry", "description": "Browse all 3,898 in-stock jewelry styles, filter by 14 categories and price tiers, MOQ 200 pcs, mixed orders supported.", "inLanguage": ["zh-CN", "en", "pt-PT"], "isPartOf": {"@id": "https://jinto-jewelry.com/#website"}, "about": {"@id": "https://jinto-jewelry.com/#organization"}}</script>
+
+</head>
+<body>
+<div class="notice-bar" data-i18n="notice_text">全站仅展示莫币零售价（进一取整）· 整单 200 件起订（单款数量不限）· 200/500/1000 件享 10%/15%/20% 优惠</div>
+<div id="app-header"></div>
+<main>
+<section class="page-hero"><div class="container">
+  <h1 data-i18n="page_title">全部产品</h1><p data-i18n="page_desc">3898 款时尚首饰，按价格区间分低 / 中 / 高 / 豪华四档，仅展示莫币零售价。</p>
+</div></section>
+<section><div class="container">
+  <div class="toolbar">
+    <div class="filters" id="filters"></div>
+    <div class="toolbar-right">
+      <input type="search" id="search-input" class="search-input" data-i18n-ph="search_ph" placeholder="搜索型号、材质或款式…">
+      <select id="sort-select" class="sort-select">
+        <option value="default" data-i18n="sort_default">默认排序</option>
+        <option value="price_asc" data-i18n="sort_price_asc">价格从低到高</option>
+        <option value="price_desc" data-i18n="sort_price_desc">价格从高到低</option>
+      </select>
+    </div>
+  </div>
+  <div class="tier-filters" id="tier-filters"></div>
+  <div class="result-line" id="result-count"></div>
+  <div class="product-grid" id="product-grid"></div>
+  <button type="button" class="btn btn-outline load-more" id="load-more" data-i18n="load_more">加载更多</button>
+</div></section>
+</main>
+<div id="app-footer"></div>
+<div id="app-chat"></div>
+<script>
+/* 三个脚本同步带码；本地预览无码时走原路径，行为完全一致 */
+(function () {
+  var q = window.XP_SHARE ? "?sharecode=" + encodeURIComponent(window.XP_SHARE) : "";
+  document.write(
+    '<script src="js/icons.js' + q + '"><\/script>' +
+    '<script src="data/products.js' + q + '"><\/script>' +
+    '<script src="js/main.js' + q + '"><\/script>'
+  );
+})();
+</script>
+</body>
+</html>

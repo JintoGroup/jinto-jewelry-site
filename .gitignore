@@ -1,0 +1,4 @@
+*.bak*
+*.genie
+.DS_Store
+Thumbs.db

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<script>
+/* 分享站资源/链接授权：站内请求自动补 sharecode；本地预览无需任何码 */
+(function () {
+  var q = new URLSearchParams(location.search);
+  var s = q.get("sharecode") || "";
+  try {
+    if (s) sessionStorage.setItem("xp-share", s);
+    else s = sessionStorage.getItem("xp-share") || "";
+  } catch (e) {}
+  window.XP_SHARE = s;
+  window.withShare = function (href) {
+    if (!s || !href) return href;
+    if (/^(https?:|mailto:|tel:|#|javascript:|data:|\/\/)/i.test(href)) return href;
+    try {
+      var u = new URL(href, location.href);
+      if (u.origin !== location.origin) return href;
+      if (!u.searchParams.has("sharecode")) u.searchParams.set("sharecode", s);
+      var base = location.pathname.replace(/[^/]*$/, "");
+      var rel = u.pathname.indexOf(base) === 0 ? u.pathname.slice(base.length) : u.pathname.replace(/^\/+/, "");
+      return rel + u.search + u.hash;
+    } catch (e) { return href; }
+  };
+  function fixA(a) { var h = a.getAttribute("href"); if (!h) return; var f = window.withShare(h); if (f !== h) a.setAttribute("href", f); }
+  function fixImg(i) { var h = i.getAttribute("src"); if (!h) return; var f = window.withShare(h); if (f !== h) i.setAttribute("src", f); }
+  function fixNodes(root) {
+    if (!root || root.nodeType !== 1) return;
+    if (root.matches) { if (root.matches("a[href]")) fixA(root); if (root.matches("img[src]")) fixImg(root); }
+    if (root.querySelectorAll) { root.querySelectorAll("a[href]").forEach(fixA); root.querySelectorAll("img[src]").forEach(fixImg); }
+  }
+  document.addEventListener("DOMContentLoaded", function () { fixNodes(document.body); });
+  if (window.MutationObserver) {
+    new MutationObserver(function (rs) { rs.forEach(function (r) { (r.addedNodes || []).forEach(fixNodes); }); })
+      .observe(document.documentElement, { childList: true, subtree: true });
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest && e.target.closest("a[href]"); if (a) fixA(a);
+  }, true);
+})();
+</script>
+<script>
+/* 静态样式表同步带码：<link> 在解析期即发请求，MutationObserver 来不及，故用 document.write 在解析期输出 */
+(function () {
+  var q = window.XP_SHARE ? "?sharecode=" + encodeURIComponent(window.XP_SHARE) : "";
+  document.write('<link rel="stylesheet" href="css/style.css' + q + '">');
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>选品清单 — 导出报价 | Jinto Jewelry</title>
+<meta name="description" content="选好首饰款式与数量，导出 Excel/CSV 清单发给销售，整单满 200 件即可下单。">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+
+
+
+
+<link rel="canonical" href="https://jinto-jewelry.com/rfq.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jinto-jewelry.com/rfq.html?lang=zh">
+<link rel="alternate" hreflang="en" href="https://jinto-jewelry.com/rfq.html?lang=en">
+<link rel="alternate" hreflang="pt-PT" href="https://jinto-jewelry.com/rfq.html?lang=pt">
+<link rel="alternate" hreflang="x-default" href="https://jinto-jewelry.com/rfq.html">
+<meta name="keywords" content="选品清单,批发报价,首饰,RFQ selection list, wholesale quote, jewelry, RFQ lista de seleção, cotação, bijuteria">
+<meta name="robots" content="noindex,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jinto Jewelry">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:title" content="Selection List — Export & Quote | Jinto Jewelry">
+<meta property="og:description" content="Pick jewelry styles and quantities, export Excel/CSV list to sales, order from 200 pcs.">
+<meta property="og:url" content="https://jinto-jewelry.com/rfq.html">
+<meta property="og:image" content="https://jinto-jewelry.com/images/logo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Selection List — Export & Quote | Jinto Jewelry">
+<meta name="twitter:description" content="Pick jewelry styles and quantities, export Excel/CSV list to sales, order from 200 pcs.">
+<meta name="twitter:image" content="https://jinto-jewelry.com/images/logo.jpg">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://jinto-jewelry.com/#organization", "name": "Jinto Jewelry", "alternateName": "Jinto 首饰", "legalName": "Jinto Jewelry", "url": "https://jinto-jewelry.com/", "logo": "https://jinto-jewelry.com/images/logo.jpg", "areaServed": ["Mozambique", "Zambia", "East Africa", "Southern Africa"], "address": {"@type": "PostalAddress", "addressCountry": "MO", "addressLocality": "Maputo"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "telephone": "+86-139-3043-3358", "email": "paul_gaoyiqi@163.com", "availableLanguage": ["Chinese", "English", "Portuguese"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://jinto-jewelry.com/#website", "url": "https://jinto-jewelry.com/", "name": "Jinto Jewelry", "inLanguage": ["zh-CN", "en", "pt-PT"], "publisher": {"@id": "https://jinto-jewelry.com/#organization"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://jinto-jewelry.com/rfq.html#webpage", "url": "https://jinto-jewelry.com/rfq.html", "name": "Selection List — Export & Quote | Jinto Jewelry", "description": "Pick jewelry styles and quantities, export Excel/CSV list to sales, order from 200 pcs.", "inLanguage": ["zh-CN", "en", "pt-PT"], "isPartOf": {"@id": "https://jinto-jewelry.com/#website"}, "about": {"@id": "https://jinto-jewelry.com/#organization"}}</script>
+
+</head>
+<body>
+<div class="notice-bar" data-i18n="notice_text">全站仅展示莫币零售价（进一取整）· 整单 200 件起订（单款数量不限）· 200/500/1000 件享 10%/15%/20% 优惠</div>
+<div id="app-header"></div>
+<main>
+<section class="page-hero"><div class="container">
+  <h1 data-i18n="rfq_page_title">我的选品清单</h1><p data-i18n="rfq_page_desc">单款数量自由填写，只要清单合计满 200 件即可下单；系统按 200 / 500 / 1000 件自动计算 10% / 15% / 20% 优惠与合计。</p>
+</div></section>
+<section><div class="container"><div id="cart-root"></div></div></section>
+</main>
+<div id="app-footer"></div>
+<div id="app-chat"></div>
+<script>
+/* 三个脚本同步带码；本地预览无码时走原路径，行为完全一致 */
+(function () {
+  var q = window.XP_SHARE ? "?sharecode=" + encodeURIComponent(window.XP_SHARE) : "";
+  document.write(
+    '<script src="js/icons.js' + q + '"><\/script>' +
+    '<script src="data/products.js' + q + '"><\/script>' +
+    '<script src="js/main.js' + q + '"><\/script>'
+  );
+})();
+</script>
+</body>
+</html>
