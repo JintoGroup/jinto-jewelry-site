@@ -31,13 +31,13 @@
       nav_downloads: "价格表", nav_contact: "联系我们", rfq: "选品清单", quote_now: "发送清单",
       notice_text: "全站仅展示莫币零售价 · 整单 200 件起订（单款数量不限）· 200/500/1000 件享 10%/15%/20% 优惠",
       brand_tag: "时尚首饰 · 批发供应",
-      hero_eyebrow: "3898 款现货 · 支持混批选购",
+      hero_eyebrow: "{styles} 款现货 · 支持混批选购",
       hero_title: "时尚首饰，莫桑比克批发供货",
       hero_sub: "Jinto 首饰 · 马普托",
       hero_desc: "耳饰、吊坠、项链、手链、戒指、套装全品类供应。全站只标莫币零售价，按整单数量自动享阶梯优惠，选好产品与数量即可导出清单发给销售。",
       hero_cta: "开始选品", hero_cta2: "查看批发优惠",
       hs1: "在售款式", hs2: "一级品类", hs3: "起订量", hs4: "最高优惠", moq_display: "200 件",
-      cat_title: "按品类选购", cat_desc: "14 个一级品类，从耳饰到首饰套装，支持跨品类混批。",
+      cat_title: "按品类选购", cat_desc: "{cats} 个一级品类，从耳饰到首饰套装，支持跨品类混批。",
       feat_title: "推荐 / 热卖款", feat_desc: "来自中文站精选款式，已按新价格表重新上架。",
       why_title: "为什么选择我们", why_desc: "面向批发买家与零售门店的供货方案",
       why1_t: "莫币零售价", why1_d: "全站只标注莫币零售价，方便核算成本。",
@@ -50,7 +50,7 @@
       cta_desc: "选品 → 填数量（整单满 200 件）→ 导出 Excel/CSV → WhatsApp 或微信发送，销售按阶梯给你正式报价。",
       cta_btn: "打开选品清单", cta_btn2: "联系销售",
       page_title: "全部产品",
-      page_desc: "3898 款时尚首饰，按价格区间分低 / 中 / 高 / 豪华四档，仅展示莫币零售价。",
+      page_desc: "{styles} 款时尚首饰，按价格区间分低 / 中 / 高 / 豪华四档，仅展示莫币零售价。",
       search_ph: "搜索型号、材质或款式…", filter_all: "全部", result_prefix: "款产品",
       sort_default: "默认排序", sort_price_asc: "价格从低到高", sort_price_desc: "价格从高到低",
       load_more: "加载更多", empty_result: "没有找到匹配的产品，换个关键词试试。",
@@ -82,7 +82,7 @@
       wh_pay_t: "报价与付款", wh_pay_d: "网站仅展示莫币零售价；批发价另附内部报价表用于招商加盟，正式报价由销售确认。",
       tbl_qty: "整单件数", tbl_off: "优惠幅度", tbl_example: "示例折后价（基准 100）",
       about_title: "关于我们", about_desc: "专注时尚首饰批发供应，连接中国制造与南部非洲市场。",
-      about_p1: "我们提供耳饰、吊坠、项链、手链、戒指、首饰套装及不锈钢、水晶饰品等 14 个一级品类、3898 款现货，面向批发商、零售商与品牌方供货。",
+      about_p1: "我们提供耳饰、吊坠、项链、手链、戒指、首饰套装等 {cats} 个一级品类、{styles} 款现货，面向批发商、零售商与品牌方供货。",
       about_p2: "全站仅展示莫币零售价，并按建议零售价区间划分低 / 中 / 高 / 豪华四档；整单 200 件起订，200 / 500 / 1000 件享 10% / 15% / 20% 优惠，支持混批选购。",
       about_p3: "本站为选品与询价工具，不在线成交。选好产品后通过 WhatsApp、微信或企业微信客服把清单发给销售，我们人工核对库存并出具正式报价。",
       contact_title: "联系我们", contact_desc: "把选品清单发给我们，获取正式报价与交期",
@@ -115,13 +115,13 @@
       nav_downloads: "Price list", nav_contact: "Contact", rfq: "My list", quote_now: "Send list",
       notice_text: "MZN retail prices only · MOQ 200 pcs per order (any qty per item) · 200/500/1000 pcs get 10%/15%/20% off",
       brand_tag: "Fashion jewelry · wholesale supply",
-      hero_eyebrow: "3,898 styles in stock · mixed lots in stock",
+      hero_eyebrow: "{styles} styles in stock · mixed lots in stock",
       hero_title: "Fashion jewelry wholesale for Mozambique",
       hero_sub: "Jinto Jewelry · Maputo",
       hero_desc: "Earrings, pendants, necklaces, bracelets, rings and sets. MZN retail prices only, with automatic discounts based on total order quantity. Pick styles and quantities, then export your list to sales.",
       hero_cta: "Start selecting", hero_cta2: "See volume discounts",
       hs1: "Styles", hs2: "Categories", hs3: "Min. order", hs4: "Max. discount", moq_display: "200 pcs",
-      cat_title: "Shop by category", cat_desc: "14 categories from earrings to jewelry sets; mixed lots welcome.",
+      cat_title: "Shop by category", cat_desc: "{cats} categories from earrings to jewelry sets; mixed lots welcome.",
       feat_title: "Featured / best sellers", feat_desc: "Selected styles from the Chinese site, re-listed with the new price table.",
       why_title: "Why buy from us", why_desc: "Supply built for wholesalers and retail stores",
       why1_t: "MZN retail price", why1_d: "Only MZN retail prices are shown — easy to budget.",
@@ -134,7 +134,7 @@
       cta_desc: "Select → set quantities (200 pcs minimum per order) → export Excel/CSV → send via WhatsApp or WeChat. We reply with a formal quote.",
       cta_btn: "Open my list", cta_btn2: "Contact sales",
       page_title: "All products",
-      page_desc: "3,898 styles grouped into Entry / Classic / Premium / Luxury price tiers. MZN retail prices only.",
+      page_desc: "{styles} styles grouped into Entry / Classic / Premium / Luxury price tiers. MZN retail prices only.",
       search_ph: "Search model, material or style…", filter_all: "All", result_prefix: "styles",
       sort_default: "Default", sort_price_asc: "Price: low to high", sort_price_desc: "Price: high to low",
       load_more: "Load more", empty_result: "No matching products. Try another keyword.",
@@ -166,7 +166,7 @@
       wh_pay_t: "Quotes & payment", wh_pay_d: "The site shows MZN retail prices only. Wholesale prices are kept in a separate internal sheet for franchise partners; sales confirms the formal quote.",
       tbl_qty: "Total order pcs", tbl_off: "Discount", tbl_example: "Example price (base 100)",
       about_title: "About us", about_desc: "Fashion jewelry wholesale, connecting Chinese manufacturing with Southern Africa.",
-      about_p1: "We supply 3,898 in-stock styles across 14 categories — earrings, pendants, necklaces, bracelets, rings, sets, stainless steel and crystal jewelry — for wholesalers, retailers and brands.",
+      about_p1: "We supply {styles} in-stock styles across {cats} categories — earrings, pendants, necklaces, bracelets, rings, sets and more — for wholesalers, retailers and brands.",
       about_p2: "The site shows MZN retail prices only, grouped into Entry / Classic / Premium / Luxury tiers by price band. MOQ 200 pcs, with 10% / 15% / 20% off at 200 / 500 / 1000 pcs. Mixed lots are supported.",
       about_p3: "This site is a selection and enquiry tool, not a checkout. Send your list via WhatsApp, WeChat or WeCom and our sales team will confirm stock and issue a formal quote.",
       contact_title: "Contact us", contact_desc: "Send your selection for a formal quote and lead time",
@@ -199,13 +199,13 @@
       nav_downloads: "Tabela de preços", nav_contact: "Contacto", rfq: "A minha lista", quote_now: "Enviar lista",
       notice_text: "Apenas preços de varejo em MZN · mín. 200 un. por encomenda (qualquer qtd. por artigo) · 200/500/1000 un. com -10%/-15%/-20%",
       brand_tag: "Joias de moda · fornecimento por atacado",
-      hero_eyebrow: "3.898 modelos em stock · lotes mistos em stock",
+      hero_eyebrow: "{styles} modelos em stock · lotes mistos em stock",
       hero_title: "Joias por atacado para Moçambique",
       hero_sub: "Jinto Jewelry · Maputo",
       hero_desc: "Brincos, pingentes, colares, pulseiras, anéis e conjuntos. Apenas preços de varejo em MZN, com descontos automáticos pela quantidade total da encomenda. Escolha modelos e quantidades e exporte a lista para as vendas.",
       hero_cta: "Começar a escolher", hero_cta2: "Ver descontos",
       hs1: "Modelos", hs2: "Categorias", hs3: "Encomenda mín.", hs4: "Desconto máx.", moq_display: "200 un.",
-      cat_title: "Comprar por categoria", cat_desc: "14 categorias, de brincos a conjuntos; lotes mistos disponíveis.",
+      cat_title: "Comprar por categoria", cat_desc: "{cats} categorias, de brincos a conjuntos; lotes mistos disponíveis.",
       feat_title: "Destaques / mais vendidos", feat_desc: "Modelos selecionados do site chinês, repostos com a nova tabela de preços.",
       why_title: "Porquê comprar connosco", why_desc: "Fornecimento pensado para atacadistas e lojas",
       why1_t: "Preço de varejo MZN", why1_d: "O site mostra apenas preços de varejo em MZN.",
@@ -218,7 +218,7 @@
       cta_desc: "Escolha → defina quantidades (mín. 200 un. por encomenda) → exporte Excel/CSV → envie por WhatsApp ou WeChat. Respondemos com uma cotação formal.",
       cta_btn: "Abrir a minha lista", cta_btn2: "Contactar vendas",
       page_title: "Todos os produtos",
-      page_desc: "3.898 modelos em quatro faixas de preço: Entrada / Clássico / Premium / Luxo. Apenas preços de varejo em MZN.",
+      page_desc: "{styles} modelos em quatro faixas de preço: Entrada / Clássico / Premium / Luxo. Apenas preços de varejo em MZN.",
       search_ph: "Pesquisar modelo, material ou estilo…", filter_all: "Todos", result_prefix: "modelos",
       sort_default: "Ordem predefinida", sort_price_asc: "Preço: mais baixo", sort_price_desc: "Preço: mais alto",
       load_more: "Carregar mais", empty_result: "Sem resultados. Experimente outra pesquisa.",
@@ -250,7 +250,7 @@
       wh_pay_t: "Cotações e pagamento", wh_pay_d: "O site mostra apenas preços de varejo em MZN. Os preços de atacado ficam numa folha interna para parceiros de franchising; as vendas confirmam a cotação formal.",
       tbl_qty: "Unidades totais", tbl_off: "Desconto", tbl_example: "Preço de exemplo (base 100)",
       about_title: "Sobre nós", about_desc: "Joias de moda por atacado, ligando a produção chinesa à África Austral.",
-      about_p1: "Fornecemos 3.898 modelos em stock em 14 categorias — brincos, pingentes, colares, pulseiras, anéis, conjuntos, joias em aço inoxidável e cristal — para atacadistas, retalhistas e marcas.",
+      about_p1: "Fornecemos {styles} modelos em stock em {cats} categorias — brincos, pingentes, colares, pulseiras, anéis, conjuntos e mais — para atacadistas, retalhistas e marcas.",
       about_p2: "O site mostra apenas preços de varejo em MZN, agrupados em faixas Entrada / Clássico / Premium / Luxo. Mínimo 200 un., com -10% / -15% / -20% às 200 / 500 / 1000 un. Lotes mistos são aceites.",
       about_p3: "Este site é uma ferramenta de seleção e consulta, não uma loja com pagamento. Envie a lista por WhatsApp, WeChat ou WeCom e a nossa equipa confirma o stock e emite a cotação formal.",
       contact_title: "Contacto", contact_desc: "Envie a sua seleção para receber cotação formal e prazo",
@@ -415,6 +415,34 @@
       '<button type="button" class="chat-opt" data-copy-wechat="' + esc(site.wechatDisplay) + '"><span class="chat-ico wx">微</span><span><b>WeChat</b><small>' + esc(site.wechatDisplay) + '</small></span></button>' +
       '</div></div>';
   }
+  function applyDynamicStats() {
+    var total = data.products.length;
+    var cats = data.categories.length;
+    var fmt = function (n) {
+      var s = String(n);
+      return s.replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+    };
+    // 数字统计（中文站 / 三语均按本地习惯，数字统一用空格千分位）
+    var elStyles = document.getElementById("stat-styles");
+    if (elStyles) elStyles.textContent = fmt(total);
+    var elCats = document.getElementById("stat-cats");
+    if (elCats) elCats.textContent = fmt(cats);
+
+    // 含数字的文案动态替换 {styles} / {cats} 占位符
+    var fill = function (el) {
+      if (!el) return;
+      var key = el.getAttribute("data-i18n");
+      if (!key) return;
+      var txt = t(key);
+      txt = txt.split("{styles}").join(fmt(total)).split("{cats}").join(fmt(cats));
+      el.textContent = txt;
+    };
+    fill(document.querySelector('[data-i18n="hero_eyebrow"]'));
+    fill(document.querySelector('[data-i18n="cat_desc"]'));
+    fill(document.querySelector('[data-i18n="page_desc"]'));
+    fill(document.querySelector('[data-i18n="about_p1"]'));
+  }
+
   function applyI18n() {
     document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
     var h = document.getElementById("app-header"); if (h) h.innerHTML = headerHTML();
@@ -442,6 +470,7 @@
     if (document.getElementById("download-grid")) renderDownloads();
     if (document.getElementById("catalog-grid")) renderCatalog();
     refreshBadge();
+    applyDynamicStats();
   }
   function setLang(next) {
     if (LANGS.indexOf(next) === -1) return;
