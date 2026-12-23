@@ -760,7 +760,7 @@
     try {
       var price = priceOf(p);
       var url = new URL(location.href);
-      var canonical = url.origin + url.pathname.replace(/\/$/, "") + "?sku=" + encodeURIComponent(p.sku);
+      var canonical = "https://www.jinto-jewelry.com" + url.pathname.replace(/\/$/, "") + "?sku=" + encodeURIComponent(p.sku);
       var ld = {
         "@context": "https://schema.org",
         "@type": "Product",
@@ -769,7 +769,7 @@
         "mpn": p.model,
         "name": val(p.name),
         "description": val(p.desc),
-        "image": new URL(p.image, location.href).href,
+        "image": new URL(p.image, "https://www.jinto-jewelry.com/").href,
         "brand": { "@type": "Brand", "name": p.brandEn || p.brand || site.brand },
         "category": subVal(p) || matVal(p),
         "material": matVal(p),
