@@ -2,3 +2,6 @@
 *.genie
 .DS_Store
 Thumbs.db
+
+# 下架产品图片备份目录（不提交）
+images/products_bak_*/
