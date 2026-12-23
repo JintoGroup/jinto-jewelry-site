@@ -43,7 +43,7 @@
 <script>
 /* 静态样式表同步带码：<link> 在解析期即发请求，MutationObserver 来不及，故用 document.write 在解析期输出 */
 (function () {
-  var q = window.XP_SHARE ? "?sharecode=" + encodeURIComponent(window.XP_SHARE) : "";
+  var q = "?v=20261223" + (window.XP_SHARE ? "&sharecode=" + encodeURIComponent(window.XP_SHARE) : "");
   document.write('<link rel="stylesheet" href="css/style.css' + q + '">');
 })();
 </script>
@@ -107,7 +107,7 @@
 <script>
 /* 三个脚本同步带码；本地预览无码时走原路径，行为完全一致 */
 (function () {
-  var q = window.XP_SHARE ? "?sharecode=" + encodeURIComponent(window.XP_SHARE) : "";
+  var q = "?v=20261223" + (window.XP_SHARE ? "&sharecode=" + encodeURIComponent(window.XP_SHARE) : "");
   document.write(
     '<script src="js/icons.js' + q + '"><\/script>' +
     '<script src="data/products.js' + q + '"><\/script>' +
