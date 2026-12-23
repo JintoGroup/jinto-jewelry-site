@@ -5,3 +5,7 @@ Thumbs.db
 
 # 下架产品图片备份目录（不提交）
 images/products_bak_*/
+
+# 对比报告与截图（本地交付物，不提交到生产站）
+.report/
+上线对比报告_*.html
