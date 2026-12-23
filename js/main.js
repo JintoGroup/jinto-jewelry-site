@@ -108,7 +108,8 @@
       moq_lock: "未达 200 件起订量，导出清单与发送给销售已锁定；继续加购凑够 200 件即可解锁。",
       retail_only: "本站仅展示莫币零售价；批发价表仅供招商加盟内部使用，不对外发布。",
       tier_tip: "档位按建议零售价区间划分，与颜色、材质、品类无关。",
-      qty_hint: "单款数量不限 · 整单合计满 200 件起订"
+      qty_hint: "单款数量不限 · 整单合计满 200 件起订",
+      "faq_title": "常见问题", "faq_sub": "关于起订量、价格、物流与下单的常见问题", "faq_q1": "起订量是多少？", "faq_a1": "整单 200 件起订（单款数量不限），支持跨品类、跨材质混批凑量。200/500/1000 件分别享 10%/15%/20% 阶梯优惠。", "faq_q2": "网站价格是最终价吗？", "faq_a2": "本站仅展示莫币（MZN）零售价，进一法取整不显示小数。批发价另附内部报价表，正式报价由销售确认。", "faq_q3": "如何下单？", "faq_a3": "在选品清单中挑选款式、填写数量，导出 Excel/CSV 清单后通过 WhatsApp 或微信发给销售，人工核对库存并出具正式报价。", "faq_q4": "物流与交期多久？", "faq_a4": "中国集货统一验货，可空运或海运至莫桑比克及周边国家，运费实报实销。交期以双方书面沟通确认为准。", "faq_q5": "支持定制或混批吗？", "faq_a5": "支持跨品类、跨材质混批，整单数量合并计算享受对应优惠；多款式现货可按清单灵活搭配下单。", "faq_q6": "如何联系销售？", "faq_a6": "通过 WhatsApp、微信或企业微信客服联系销售团队，最快响应为 WhatsApp，直接发送导出的清单文件即可。"
     },
     en: {
       nav_products: "Products", nav_categories: "Categories", nav_wholesale: "Wholesale", nav_about: "About us",
@@ -192,7 +193,8 @@
       moq_lock: "Below the 200 pcs minimum — exporting and sending the list are locked. Add more items to reach 200 pcs.",
       retail_only: "This site shows MZN retail prices only; the wholesale price sheet is internal, for franchise partners.",
       tier_tip: "Tiers are defined by retail price bands only, not by colour, material or category.",
-      qty_hint: "Any qty per item · 200 pcs min. for the whole order"
+      qty_hint: "Any qty per item · 200 pcs min. for the whole order",
+      "faq_title": "FAQ", "faq_sub": "Common questions about MOQ, pricing, logistics and ordering", "faq_q1": "What is the minimum order quantity?", "faq_a1": "MOQ is 200 pcs per order (any quantity per item). Mixed categories and materials count together; 200/500/1000 pcs get 10%/15%/20% off.", "faq_q2": "Are the site prices final?", "faq_a2": "The site shows Mozambican metical (MZN) retail prices only, rounded up with no decimals. Wholesale prices are on an internal sheet, confirmed by sales.", "faq_q3": "How do I place an order?", "faq_a3": "Pick styles and quantities in the selection list, export an Excel/CSV list and send it via WhatsApp or WeChat. Sales verify stock and issue a formal quote.", "faq_q4": "What are the shipping and lead times?", "faq_a4": "Goods are consolidated and inspected in China, then shipped by air or sea to Mozambique and neighbouring countries; freight is charged at cost. Lead time is confirmed in writing.", "faq_q5": "Do you support mixed or custom orders?", "faq_a5": "Yes — mixed categories and materials are combined for the tier discount. Many in-stock styles can be configured to order.", "faq_q6": "How do I contact sales?", "faq_a6": "Reach us via WhatsApp, WeChat or WeCom. WhatsApp is fastest — just send your exported list file."
     },
     pt: {
       nav_products: "Produtos", nav_categories: "Categorias", nav_wholesale: "Atacado", nav_about: "Sobre nós",
@@ -276,7 +278,8 @@
       moq_lock: "Abaixo do mínimo de 200 un. — exportação e envio da lista bloqueados. Adicione artigos até atingir 200 un.",
       retail_only: "Este site mostra apenas preços de varejo em MZN; a folha de preços de atacado é interna, para parceiros de franchising.",
       tier_tip: "As faixas são definidas apenas pelo preço de varejo, não por cor, material ou categoria.",
-      qty_hint: "Qualquer qtd. por artigo · mín. 200 un. no total"
+      qty_hint: "Qualquer qtd. por artigo · mín. 200 un. no total",
+      "faq_title": "Perguntas frequentes", "faq_sub": "Perguntas comuns sobre quantidade mínima, preços, logística e encomendas", "faq_q1": "Qual é a quantidade mínima?", "faq_a1": "Mínimo de 200 unidades por encomenda (qualquer quantidade por artigo). Categorias e materiais mistos contam juntos; 200/500/1000 un. têm 10%/15%/20% de desconto.", "faq_q2": "Os preços do site são finais?", "faq_a2": "O site mostra apenas preços de varejo em meticais (MZN), arredondados sem decimais. Os preços de atacado estão numa folha interna, confirmados pelas vendas.", "faq_q3": "Como faço uma encomenda?", "faq_a3": "Escolha artigos e quantidades na lista, exporte Excel/CSV e envie por WhatsApp ou WeChat. As vendas verificam o stock e emitem a cotação.", "faq_q4": "Quais são os prazos de envio?", "faq_a4": "As mercadorias são consolidadas e inspecionadas na China e enviadas por via aérea ou marítima para Moçambique e países vizinhos; o frete é cobrado a custo. O prazo é confirmado por escrito.", "faq_q5": "Apoiam encomendas mistas ou personalizadas?", "faq_a5": "Sim — categorias e materiais mistos combinam para o desconto. Muitos artigos em stock podem ser configurados por encomenda.", "faq_q6": "Como contacto as vendas?", "faq_a6": "Contacte-nos via WhatsApp, WeChat ou WeCom. O WhatsApp é o mais rápido — basta enviar o ficheiro da lista exportada."
     }
   };
 
@@ -370,12 +373,12 @@
   // ==================== 头部 / 页脚 / 客服 ====================
   function headerHTML() {
     var nav = [
-      ["products.html", "nav_products"], ["catalog.html", "nav_categories"],
-      ["wholesale.html", "nav_wholesale"], ["about.html", "nav_about"],
-      ["downloads.html", "nav_downloads"], ["contact.html", "nav_contact"]
+      ["products", "nav_products"], ["catalog", "nav_categories"],
+      ["wholesale", "nav_wholesale"], ["about", "nav_about"],
+      ["downloads", "nav_downloads"], ["contact", "nav_contact"]
     ];
     return '<header class="site-header"><div class="container header-inner">' +
-      '<a class="brand" href="' + withShare("index.html") + '">' +
+      '<a class="brand" href="' + withShare("./") + '">' +
         '<div class="brand-mark brand-mark-img"><img src="' + withShare(site.logo) + '" alt="' + esc(site.brand) + '"></div>' +
         '<div><div class="brand-name">' + esc(site.brand) + '</div>' +
         '<div class="brand-sub" data-i18n="brand_tag">' + esc(t("brand_tag")) + '</div></div></a>' +
@@ -385,7 +388,7 @@
       '<div class="header-actions">' +
         '<div class="lang-switch"></div>' +
         '<span class="moq-chip">' + esc(t("moq_label")) + '</span>' +
-        '<a class="btn btn-rfq btn-sm" href="' + withShare("rfq.html") + '" data-i18n="rfq">' + esc(t("rfq")) +
+        '<a class="btn btn-rfq btn-sm" href="' + withShare("rfq") + '" data-i18n="rfq">' + esc(t("rfq")) +
         '<span data-cart-badge></span></a>' +
         '<button type="button" class="mobile-toggle" aria-label="Menu">' + (window.icon ? window.icon("menu") : "☰") + '</button>' +
       '</div></div></header>';
@@ -395,10 +398,10 @@
       '<div><div class="footer-brand">' + esc(site.brand) + '</div><p data-i18n="footer_about">' + esc(t("footer_about")) + '</p>' +
       '<p class="footer-note" data-i18n="footer_note">' + esc(t("footer_note")) + '</p></div>' +
       '<div><h4>' + esc(t("nav_products")) + '</h4>' +
-        '<a href="' + withShare("products.html") + '">' + esc(t("page_title")) + '</a>' +
-        '<a href="' + withShare("catalog.html") + '">' + esc(t("cat_title2")) + '</a>' +
-        '<a href="' + withShare("wholesale.html") + '">' + esc(t("wh_title")) + '</a>' +
-        '<a href="' + withShare("downloads.html") + '">' + esc(t("dl_title")) + '</a></div>' +
+        '<a href="' + withShare("products") + '">' + esc(t("page_title")) + '</a>' +
+        '<a href="' + withShare("catalog") + '">' + esc(t("cat_title2")) + '</a>' +
+        '<a href="' + withShare("wholesale") + '">' + esc(t("wh_title")) + '</a>' +
+        '<a href="' + withShare("downloads") + '">' + esc(t("dl_title")) + '</a></div>' +
       '<div><h4>' + esc(t("contact_title")) + '</h4>' +
         '<a href="' + waLink("") + '" target="_blank" rel="noopener">WhatsApp · ' + esc(site.whatsappDisplay) + '</a>' +
         '<span>WeChat · ' + esc(site.wechatDisplay) + '</span>' +
@@ -471,6 +474,26 @@
     if (document.getElementById("catalog-grid")) renderCatalog();
     refreshBadge();
     applyDynamicStats();
+    injectFaqJsonLd();
+  }
+  function injectFaqJsonLd() {
+    // FAQPage 结构化数据：利于 AI/大模型（GEO）与搜索引擎富媒体结果引用常见问题
+    try {
+      var qas = [];
+      for (var i = 1; i <= 6; i++) {
+        var q = t("faq_q" + i), a = t("faq_a" + i);
+        if (q && q.indexOf("faq_q") === -1) qas.push({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": a } });
+      }
+      if (!qas.length) return;
+      var old = document.getElementById("faq-jsonld");
+      if (old) old.remove();
+      var ld = { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qas };
+      var s = document.createElement("script");
+      s.type = "application/ld+json";
+      s.id = "faq-jsonld";
+      s.textContent = JSON.stringify(ld);
+      document.head.appendChild(s);
+    } catch (e) {}
   }
   function setLang(next) {
     if (LANGS.indexOf(next) === -1) return;
@@ -489,11 +512,11 @@
   }
   function productCard(p) {
     return '<article class="product-card">' +
-      '<a class="product-visual" href="' + withShare("product.html?sku=" + encodeURIComponent(p.sku)) + '">' + productVisual(p) + '</a>' +
+      '<a class="product-visual" href="' + withShare("product?sku=" + encodeURIComponent(p.sku)) + '">' + productVisual(p) + '</a>' +
       '<div class="product-body">' +
         '<div class="product-meta"><span class="product-sku">' + esc(p.model) + '</span>' +
         '<span class="product-tier">' + esc(tierName(p.tier)) + '</span></div>' +
-        '<a class="product-name" href="' + withShare("product.html?sku=" + encodeURIComponent(p.sku)) + '">' + esc(val(p.name)) + '</a>' +
+        '<a class="product-name" href="' + withShare("product?sku=" + encodeURIComponent(p.sku)) + '">' + esc(val(p.name)) + '</a>' +
         '<p class="product-desc">' + esc(val(p.desc).slice(0, 76)) + (val(p.desc).length > 76 ? "…" : "") + '</p>' +
         '<div class="product-price">' + priceBlock(p) + '</div>' +
         '<div class="rfq-add-row"><input type="number" min="1" value="1" class="rfq-qty" data-qty-for="' + esc(p.sku) + '" aria-label="' + esc(t("qty")) + '">' +
@@ -506,7 +529,7 @@
     var el = document.getElementById("category-grid");
     if (!el) return;
     el.innerHTML = data.categories.map(function (c) {
-      return '<a class="category-card" href="' + withShare("products.html?cat=" + encodeURIComponent(c.id)) + '">' +
+      return '<a class="category-card" href="' + withShare("products?cat=" + encodeURIComponent(c.id)) + '">' +
         '<div class="category-icon">' + (window.icon ? window.icon(c.icon) : "") + '</div>' +
         '<div><h3>' + esc(val(c.name)) + '</h3><p>' + esc(c.count) + " " + esc(t("result_prefix")) + '</p></div></a>';
     }).join("");
@@ -575,7 +598,7 @@
         ? '<img src="' + withShare(p.image) + '" alt="' + esc(val(p.name)) + '" loading="' + (i === 0 ? "eager" : "lazy") + '">'
         : (window.icon ? window.icon("box") : "");
       return '<a class="hero-panel' + (i === 0 ? " active" : "") + '" data-panel="' + i + '" ' +
-        'href="' + withShare("product.html?sku=" + encodeURIComponent(p.sku)) + '">' +
+        'href="' + withShare("product?sku=" + encodeURIComponent(p.sku)) + '">' +
         '<div class="hero-panel-img">' + img +
         (discount ? '<span class="hero-discount">' + discount + '</span>' : '') + '</div>' +
         '<div class="hero-panel-caption"><div class="hero-slide-name">' + esc(val(p.name)) + '</div>' +
@@ -589,7 +612,7 @@
         ? '<img src="' + withShare(p.image) + '" alt="" loading="lazy">'
         : (window.icon ? window.icon("box") : "");
       return '<a class="hero-list-item' + (i === 0 ? " active" : "") + '" data-index="' + i + '" ' +
-        'href="' + withShare("product.html?sku=" + encodeURIComponent(p.sku)) + '">' +
+        'href="' + withShare("product?sku=" + encodeURIComponent(p.sku)) + '">' +
         '<span class="hero-list-thumb">' + thumb + '</span>' +
         '<span class="hero-list-info"><span class="hero-list-name">' + esc(val(p.name)) + '</span>' +
         '<span class="hero-list-price">' + (p.price != null ? money(p.price) : "") + '</span></span>' +
@@ -668,7 +691,7 @@
       wrap.addEventListener("click", function (e) {
         var b = e.target.closest(".filter-btn"); if (!b) return;
         var c = b.getAttribute("data-cat");
-        location.href = withShare(c ? "products.html?cat=" + encodeURIComponent(c) : "products.html");
+        location.href = withShare(c ? "products?cat=" + encodeURIComponent(c) : "products");
       });
     }
     var input = document.getElementById("search-input");
@@ -703,7 +726,7 @@
         '<div class="detail-visual">' + productVisual(p) + '</div>' +
         '<div class="detail-thumb-hint">' + esc(t("condition_new")) + ' · ' + esc(t("logistics_inline")) + '</div>' +
       '</div><div>' +
-        '<div class="breadcrumb"><a href="' + withShare("products.html?cat=" + encodeURIComponent(p.category)) + '">← ' + esc(t("back")) + '</a></div>' +
+        '<div class="breadcrumb"><a href="' + withShare("products?cat=" + encodeURIComponent(p.category)) + '">← ' + esc(t("back")) + '</a></div>' +
         '<div class="detail-sku">' + esc(t("model")) + ': ' + esc(p.model) + ' · <span class="detail-tier">' + esc(t("tier_tag")) + ': ' + esc(tierName(p.tier)) + '</span></div>' +
         '<h1 class="detail-title">' + esc(val(p.name)) + '</h1>' +
         '<div class="detail-price-box"><span class="detail-price-label">' + esc(t("price_label")) + '</span>' +
@@ -724,12 +747,46 @@
           '<div class="rfq-add-row rfq-add-row-detail"><input type="number" min="1" value="1" class="rfq-qty" data-qty-for="' + esc(p.sku) + '" aria-label="' + esc(t("qty")) + '">' +
           '<button type="button" class="btn btn-rfq" data-add-cart="' + esc(p.sku) + '">' + esc(t("add_to_list")) + '</button></div>' +
           '<p class="qty-hint">' + esc(t("qty_hint")) + '</p>' +
-          '<a class="btn btn-outline btn-block" href="' + withShare("rfq.html") + '">' + esc(t("view_list")) + '<span data-cart-badge></span></a>' +
+          '<a class="btn btn-outline btn-block" href="' + withShare("rfq") + '">' + esc(t("view_list")) + '<span data-cart-badge></span></a>' +
           '<div class="contact-channels"><a class="btn btn-whatsapp btn-block" target="_blank" rel="noopener" href="' + esc(waLink(inquiryText(p))) + '">' + esc(t("inquire_btn")) + '</a>' +
           '<button type="button" class="btn btn-wechat btn-block" data-copy-wechat="' + esc(site.wechatDisplay) + '">' + esc(t("inquire_btn2")) + ' · ' + esc(site.wechatDisplay) + '</button></div>' +
         '</div>' +
       '</div></div>' +
       (related.length ? '<div class="related-wrap"><div class="section-head"><h2>' + esc(t("related")) + '</h2></div><div class="product-grid">' + related.map(productCard).join("") + '</div></div>' : "");
+    injectProductJsonLd(p);
+  }
+  function injectProductJsonLd(p) {
+    // 注入 Product 结构化数据（schema.org），利于搜索引擎富媒体结果与 AI/大模型理解产品
+    try {
+      var price = priceOf(p);
+      var url = new URL(location.href);
+      var canonical = url.origin + url.pathname.replace(/\/$/, "") + "?sku=" + encodeURIComponent(p.sku);
+      var ld = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "@id": canonical,
+        "sku": p.sku,
+        "mpn": p.model,
+        "name": val(p.name),
+        "description": val(p.desc),
+        "image": new URL(p.image, location.href).href,
+        "brand": { "@type": "Brand", "name": p.brandEn || p.brand || site.brand },
+        "category": subVal(p) || matVal(p),
+        "material": matVal(p),
+        "offers": {
+          "@type": "Offer",
+          "url": canonical,
+          "priceCurrency": site.currency || "MZN",
+          "price": price,
+          "availability": "https://schema.org/InStock",
+          "priceValidUntil": new Date(Date.now() + 90 * 864e5).toISOString().slice(0, 10)
+        }
+      };
+      var s = document.createElement("script");
+      s.type = "application/ld+json";
+      s.textContent = JSON.stringify(ld);
+      document.head.appendChild(s);
+    } catch (e) {}
   }
   function inquiryText(p) {
     return "[" + p.model + "] " + val(p.name) + " · " + t("price_label") + ": " + money(priceOf(p)) + " — " + site.brand;
@@ -799,7 +856,7 @@
     if (!rows.length) {
       root.innerHTML = '<div class="empty-cart"><div class="empty-icon">' + (window.icon ? window.icon("box") : "") + '</div>' +
         '<h3>' + esc(t("empty_cart")) + '</h3><p>' + esc(t("empty_cart_d")) + '</p>' +
-        '<a class="btn btn-primary" href="' + withShare("products.html") + '">' + esc(t("browse_products")) + '</a></div>';
+        '<a class="btn btn-primary" href="' + withShare("products") + '">' + esc(t("browse_products")) + '</a></div>';
       return;
     }
     var body = rows.map(function (r) {
@@ -903,7 +960,7 @@
     el.innerHTML = data.categories.map(function (c) {
       var picks = data.products.filter(function (p) { return p.category === c.id; }).slice(0, 4);
       return '<section class="catalog-block"><div class="catalog-head"><h2>' + esc(val(c.name)) + '</h2>' +
-        '<a href="' + withShare("products.html?cat=" + encodeURIComponent(c.id)) + '">' + esc(t("page_title")) + ' →</a></div>' +
+        '<a href="' + withShare("products?cat=" + encodeURIComponent(c.id)) + '">' + esc(t("page_title")) + ' →</a></div>' +
         '<p class="catalog-desc">' + esc(val(c.desc)) + '</p><div class="product-grid">' + picks.map(productCard).join("") + '</div></section>';
     }).join("");
   }
